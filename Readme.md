@@ -1,5 +1,7 @@
 # MPU (Memory Protection Unit) and Cache Management on Cortex-M7
 
+![cover image](./imgs/cover.jpeg)
+
 ## Contents
 
 1. [MPU (Memory Protection Unit)](#mpu-memory-protection-unit)
